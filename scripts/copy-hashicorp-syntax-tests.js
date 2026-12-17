@@ -10,16 +10,7 @@ const REPO = 'https://github.com/hashicorp/syntax'
 const COMMIT = 'd3a15216cf0b08351cbc4fc7bc5beb5b8304b161'
 
 const getTestName = (baseName) => {
-  return (
-    'hashicorp-syntax-' +
-    baseName
-      .toLowerCase()
-      .trim()
-      .replaceAll(' ', '-')
-      .replaceAll('/', '-')
-      .replaceAll(',', '')
-      .replaceAll('_', '-')
-  )
+  return 'hashicorp-syntax-' + baseName.toLowerCase().trim().replaceAll(' ', '-').replaceAll('/', '-').replaceAll(',', '').replaceAll('_', '-')
 }
 
 const getAllTests = async (folder) => {

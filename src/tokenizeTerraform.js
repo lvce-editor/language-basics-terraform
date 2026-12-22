@@ -123,7 +123,7 @@ const RE_SLASH = /^\//
 const RE_BLOCK_COMMENT_START = /^\/\*/
 const RE_BLOCK_COMMENT_CONTENT = /^.+?(?=\*\/)/
 const RE_BLOCK_COMMENT_END = /^\*\//
-const RE_VARIABLE_NAME_SPECIAL = /\p{L}/u
+const RE_VARIABLE_NAME_SPECIAL = /^\p{L}/u
 
 const RE_KEYWORD = /^(?:false|true)\b/
 
